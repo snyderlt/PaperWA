@@ -15,7 +15,7 @@ PaperWA 是一个面向 Codex 的学术论文写作 Skill，用于辅助撰写�
 - 根据审稿意见撰写 point-by-point response。
 - 撰写 cover letter。
 - 根据目标期刊风格调整语气、结构和长度。
-- 检查并减少空泛、重复、模板感和 AI 味重的问题。
+- 检查并减少空泛、重复、机械、生硬或模板化表达。
 
 ## 学术诚信原则
 
@@ -71,11 +71,11 @@ sci-paper-writing-assistant/
 用 paperwa 帮我润色 Abstract，要求保留原意，提升学术表达，避免夸大结果。
 ```
 
-如果你希望 Codex 自动发现该 Skill，可以把 `sci-paper-writing-assistant/` 文件夹放入你的 Codex skills 目录，例如：
+如果你希望 Codex 自动发现该 Skill，可以把 `sci-paper-writing-assistant/` 安装到你的 Codex skills 目录。推荐安装目录名使用 Skill 的内部名称 `paperwa`：
 
 ```bash
 mkdir -p ~/.codex/skills
-cp -R sci-paper-writing-assistant ~/.codex/skills/
+cp -R sci-paper-writing-assistant ~/.codex/skills/paperwa
 ```
 
 ## 建议提供的信息
@@ -107,7 +107,7 @@ PaperWA is a Codex Skill for academic manuscript writing, revision, and polishin
 - Draft point-by-point responses to reviewers.
 - Write journal cover letters.
 - Adapt tone, structure, and length to a target journal.
-- Reduce vague, repetitive, template-like, or AI-sounding writing without adding unsupported content.
+- Reduce vague, repetitive, mechanical, or template-like wording without adding unsupported content.
 
 ## Academic Integrity
 
@@ -121,6 +121,33 @@ PaperWA follows strict academic integrity boundaries:
 - It can improve naturalness, logic, academic expression, and readability.
 
 When information is missing, PaperWA marks it with `[需要补充：...]` and frames uncertain content as a “tentative assumption” or “optional expression.”
+
+## Repository Structure
+
+```text
+sci-paper-writing-assistant/
+  SKILL.md
+  references/
+    sci_paper_structure.md
+    academic_style_guide.md
+    section_writing_guide.md
+    revision_and_response_guide.md
+    citation_and_ethics_guide.md
+  templates/
+    title_abstract_keywords_template.md
+    introduction_template.md
+    methods_template.md
+    results_template.md
+    discussion_template.md
+    conclusion_template.md
+    cover_letter_template.md
+    response_to_reviewers_template.md
+  checklists/
+    pre_submission_checklist.md
+    language_polishing_checklist.md
+    figure_table_checklist.md
+    reviewer_response_checklist.md
+```
 
 ## How To Use
 
@@ -136,11 +163,11 @@ Another example:
 Use paperwa to polish my Abstract. Preserve the original meaning, improve academic expression, and avoid overstating the findings.
 ```
 
-To make Codex discover the Skill automatically, copy the folder into your Codex skills directory:
+To make Codex discover the Skill automatically, install `sci-paper-writing-assistant/` into your Codex skills directory. The recommended installed folder name is the internal Skill name, `paperwa`:
 
 ```bash
 mkdir -p ~/.codex/skills
-cp -R sci-paper-writing-assistant ~/.codex/skills/
+cp -R sci-paper-writing-assistant ~/.codex/skills/paperwa
 ```
 
 ## Recommended Inputs

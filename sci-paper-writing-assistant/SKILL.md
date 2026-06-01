@@ -1,6 +1,6 @@
 ---
 name: paperwa
-description: "Assist with SCI/SSCI/EI English academic paper writing, revision, polishing, journal-style adaptation, figure/table narrative, novelty/gap/contribution extraction, cover letters, and response-to-reviewers using user-provided research materials. Use when the user asks to draft, expand, restructure, polish, or evaluate manuscripts, abstracts, IMRaD sections, reviewer responses, or submission materials while preserving academic integrity and avoiding fabricated data or citations."
+description: "PaperWA academic paper writing assistant for SCI/SSCI/EI English manuscripts, revision, polishing, journal-style adaptation, figure/table narrative, novelty/gap/contribution extraction, cover letters, and response-to-reviewers using user-provided research materials. Use when the user mentions PaperWA/paperwa or asks to draft, expand, restructure, polish, or evaluate manuscripts, abstracts, IMRaD sections, reviewer responses, or submission materials while preserving academic integrity and avoiding fabricated data or citations."
 ---
 
 # PaperWA
